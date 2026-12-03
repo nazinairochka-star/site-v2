@@ -386,7 +386,9 @@
 
     .price-card:hover { transform: translateY(-6px); border-color: rgba(245, 158, 11, .4); box-shadow: 0 18px 44px rgba(0, 0, 0, .5); }
 
-    .price-card.featured { background: rgba(245, 158, 11, .05); }
+    .price-card.featured { background: rgba(245, 158, 11, .05); overflow: visible; }
+
+    .price-card.featured.spot::after { border-radius: 22px; }
 
     .badge {
       position: absolute;
